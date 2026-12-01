@@ -9,14 +9,14 @@ Selected case studies from my instructional design portfolio. Each one sets out 
 
 | Case study | What the learner does |
 |---|---|
-| [Wind-Turbine Alarm Calls: Restart or Hold?](https://portfolio-instructional-designer.vercel.app/work/turbine-7/) | Offshore wind control-room technicians decide whether to restart or hold across eight alarm cases under production-desk pressure, then write a handover note |
-| [Cold-Chain Goods-In: Decision Training for Dock Receivers](https://portfolio-instructional-designer.vercel.app/work/cold-chain/) | Chilled-goods dock receivers complete a 21-decision certification module and a dock run against the clock, where core temperatures are hidden and the CMR can be signed too early |
-| [Phishing Recognition Drill: Report, Verify or Trust](https://portfolio-instructional-designer.vercel.app/work/dont-click/) | Office staff read each sender address right to left, name the registered domain, and decide whether to report, verify or trust the message |
-| [Pharmacy Double-Check Training: Errors vs Over-Flags](https://portfolio-instructional-designer.vercel.app/work/medcheck/) | Hospital pharmacy technicians flag or clear five prescriptions, name the faulty line and the problem, and write the annotation |
-| [Craft-Dairy Process Training: Expert Interview to Floor-Ready Kit](https://portfolio-instructional-designer.vercel.app/work/craft-dairy/) | New dairy operators follow a tank-line routine built from a founder interview, choose the record over the surface cue at four gates, and write the deviation note |
-| [Vetting Adjudication: Weight the Pattern, Not the Story](https://portfolio-instructional-designer.vercel.app/work/faithful-copy/) | Vetting staff tag twelve documents in a dossier, weigh one vivid disclosure against a quiet pattern, and write the conditions or the reason |
-| [Async Process Handover: Built for the 22:00 Reader](https://portfolio-instructional-designer.vercel.app/work/the-handover/) | Learners build a handover document on a 15-point budget, then test it in a Friday-night replay that uses real IST/CET clock arithmetic |
-| [AI-Assisted Customer Email: Verify Before You Send](https://portfolio-instructional-designer.vercel.app/work/ai-literacy/) | In an 8-minute 3D micro-lesson, support agents find the three real risks in a confident AI draft, climb a four-rung Verify ladder and make the send decision |
+| [Wind-Turbine Alarm Calls: Restart or Hold?](https://www.usadaworks.cyou/work/turbine-7/) | Offshore wind control-room technicians decide whether to restart or hold across eight alarm cases under production-desk pressure, then write a handover note |
+| [Cold-Chain Goods-In: Decision Training for Dock Receivers](https://www.usadaworks.cyou/work/cold-chain/) | Chilled-goods dock receivers complete a 21-decision certification module and a dock run against the clock, where core temperatures are hidden and the CMR can be signed too early |
+| [Phishing Recognition Drill: Report, Verify or Trust](https://www.usadaworks.cyou/work/dont-click/) | Office staff read each sender address right to left, name the registered domain, and decide whether to report, verify or trust the message |
+| [Pharmacy Double-Check Training: Errors vs Over-Flags](https://www.usadaworks.cyou/work/medcheck/) | Hospital pharmacy technicians flag or clear five prescriptions, name the faulty line and the problem, and write the annotation |
+| [Craft-Dairy Process Training: Expert Interview to Floor-Ready Kit](https://www.usadaworks.cyou/work/craft-dairy/) | New dairy operators follow a tank-line routine built from a founder interview, choose the record over the surface cue at four gates, and write the deviation note |
+| [Vetting Adjudication: Weight the Pattern, Not the Story](https://www.usadaworks.cyou/work/faithful-copy/) | Vetting staff tag twelve documents in a dossier, weigh one vivid disclosure against a quiet pattern, and write the conditions or the reason |
+| [Async Process Handover: Built for the 22:00 Reader](https://www.usadaworks.cyou/work/the-handover/) | Learners build a handover document on a 15-point budget, then test it in a Friday-night replay that uses real IST/CET clock arithmetic |
+| [AI-Assisted Customer Email: Verify Before You Send](https://www.usadaworks.cyou/work/ai-literacy/) | In an 8-minute 3D micro-lesson, support agents find the three real risks in a confident AI draft, climb a four-rung Verify ladder and make the send decision |
 
 ## Immersive 3D learning (three.js)
 
@@ -26,11 +26,11 @@ Five browser-based 3D learning games and mini courses. Realistic detail appears 
 
 | Project | What the learner does | Play |
 |---|---|---|
-| [Lunar Field Expedition](https://github.com/iwyusdaz/lunar-field-expedition) | Lands at the real Apollo 15 site, reads the terrain under changing sunlight, plans a sampling traverse and defends the findings | [Play](https://immersive-learning-showcase.vercel.app/play/lunar-field-expedition/) |
-| [The Object Detective](https://github.com/iwyusdaz/object-detective) | Examines real Smithsonian 3D scans under raking light, checks them against archival records and writes an honest museum label | [Play](https://immersive-learning-showcase.vercel.app/play/object-detective/) |
-| [Hazard Hunt](https://github.com/iwyusdaz/hazard-hunt) | Spots warehouse hazards in realistic 3D, replays a near-miss with pause-and-decide moments and practices reporting (workplace safety) | [Play](https://immersive-learning-showcase.vercel.app/play/hazard-hunt/) |
-| [Field Ecologist](https://github.com/iwyusdaz/field-ecologist) | Designs a sampling plan for a meadow, then sees the true population and how the sampling design biased the estimate | [Play](https://immersive-learning-showcase.vercel.app/play/field-ecologist/) |
-| [Glacier Time Machine](https://github.com/iwyusdaz/glacier-time-machine) | Aligns USGS repeat photos from 1941, 1950 and 2004 to real 3D terrain of Muir Inlet, Alaska, measures glacier retreat and reasons about causes and uncertainty | [Play](https://immersive-learning-showcase.vercel.app/play/glacier-time-machine/) |
+| [Lunar Field Expedition](https://github.com/iwyusdaz/lunar-field-expedition) | Lands at the real Apollo 15 site, reads the terrain under changing sunlight, plans a sampling traverse and defends the findings | [Play](https://www.usadaworks.cyou/play/lunar-field-expedition/) |
+| [The Object Detective](https://github.com/iwyusdaz/object-detective) | Examines real Smithsonian 3D scans under raking light, checks them against archival records and writes an honest museum label | [Play](https://www.usadaworks.cyou/play/object-detective/) |
+| [Hazard Hunt](https://github.com/iwyusdaz/hazard-hunt) | Spots warehouse hazards in realistic 3D, replays a near-miss with pause-and-decide moments and practices reporting (workplace safety) | [Play](https://www.usadaworks.cyou/play/hazard-hunt/) |
+| [Field Ecologist](https://github.com/iwyusdaz/field-ecologist) | Designs a sampling plan for a meadow, then sees the true population and how the sampling design biased the estimate | [Play](https://www.usadaworks.cyou/play/field-ecologist/) |
+| [Glacier Time Machine](https://github.com/iwyusdaz/glacier-time-machine) | Aligns USGS repeat photos from 1941, 1950 and 2004 to real 3D terrain of Muir Inlet, Alaska, measures glacier retreat and reasons about causes and uncertainty | [Play](https://www.usadaworks.cyou/play/glacier-time-machine/) |
 
 These work best in a desktop or laptop browser, and phones get lighter graphics. Phone support has been checked in emulation only, not on physical phones. Functional, accessibility and performance testing is automated, and agent-based design reviews were run on earlier versions. No real learners have used these yet, and each repo's `STATUS.md` lists its known open issues.
 
