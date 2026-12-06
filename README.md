@@ -9,14 +9,14 @@ Selected case studies from my instructional design portfolio. Each one sets out 
 
 | Case study | What the learner does |
 |---|---|
-| [Wind-Turbine Alarm Calls: Restart or Hold?](https://www.usadaworks.cyou/work/turbine-7/) | Offshore wind control-room technicians decide whether to restart or hold across eight alarm cases under production-desk pressure, then write a handover note |
-| [Cold-Chain Goods-In: Decision Training for Dock Receivers](https://www.usadaworks.cyou/work/cold-chain/) | Chilled-goods dock receivers complete a 21-decision certification module and a dock run against the clock, where core temperatures are hidden and the CMR can be signed too early |
+| [Wind-Turbine Alarm Calls: Restart or Hold?](https://www.usadaworks.cyou/work/turbine-7/) | Offshore wind control-room technicians decide whether to restart, hold or escalate on four alarms drawn from a bank of nine, under production-desk pressure, then write a handover note and mark two from the incoming shift |
+| [Cold-Chain Goods-In: Decision Training for Dock Receivers](https://www.usadaworks.cyou/work/cold-chain/) | Chilled-goods dock receivers read the logger, place the probes and keep each pallet's dock clock under the limit with a CMR they can sign too early, then pass a 7-of-8 certification round, all in one 3D receiving bay |
 | [Phishing Recognition Drill: Report, Verify or Trust](https://www.usadaworks.cyou/work/dont-click/) | Office staff read each sender address right to left, name the registered domain, and decide whether to report, verify or trust the message |
 | [Pharmacy Double-Check Training: Errors vs Over-Flags](https://www.usadaworks.cyou/work/medcheck/) | Hospital pharmacy technicians flag or clear five prescriptions, name the faulty line and the problem, and write the annotation |
 | [Craft-Dairy Process Training: Expert Interview to Floor-Ready Kit](https://www.usadaworks.cyou/work/craft-dairy/) | New dairy operators follow a tank-line routine built from a founder interview, choose the record over the surface cue at four gates, and write the deviation note |
 | [Vetting Adjudication: Weight the Pattern, Not the Story](https://www.usadaworks.cyou/work/faithful-copy/) | Vetting staff tag twelve documents in a dossier, weigh one vivid disclosure against a quiet pattern, and write the conditions or the reason |
 | [Async Process Handover: Built for the 22:00 Reader](https://www.usadaworks.cyou/work/the-handover/) | Learners build a handover document on a 15-point budget, then test it in a Friday-night replay that uses real IST/CET clock arithmetic |
-| [AI-Assisted Customer Email: Verify Before You Send](https://www.usadaworks.cyou/work/ai-literacy/) | In an 8-minute 3D micro-lesson, support agents find the three real risks in a confident AI draft, climb a four-rung Verify ladder and make the send decision |
+| [AI-Assisted Customer Email: Verify Before You Send](https://www.usadaworks.cyou/work/ai-literacy/) | In an 8-minute 3D micro-lesson, support agents call each passage of a confident AI draft risk or safe, climb a four-rung Verify ladder, route the claim they can't verify and make the send decision |
 
 ## Immersive 3D learning (three.js)
 
